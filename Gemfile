@@ -3,7 +3,7 @@ source 'https://rubygems.org'
 # Specify your gem's dependencies in activerecord-hierarchical_query.gemspec
 gemspec
 
-gem 'pg', '>= 0.21', '< 1.6'
+gem 'pg', '>= 0.21', '< 1.7'
 gem 'activerecord', '>= 5.0', '< 8'
 
 group :local do
